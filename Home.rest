@@ -1,2 +1,2 @@
 Welcome to the Core XDemic Wiki. This wiki documents the complete platform
-- Specs
+ - Specs
